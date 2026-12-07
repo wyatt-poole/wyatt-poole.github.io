@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "N228KQ7JL6.com.wyattpoole.sidestorebridge.N228KQ7JL6",
+          "N228KQ7JL6.com.wyattpoole.sidestorebridge"
+        ],
+        "components": [
+          { "/": "/ssb/*", "comment": "SideStoreBridge install/source links" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": { "apps": [] }
+}
